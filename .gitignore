@@ -1,0 +1,12 @@
+# Python
+backend-fastapi/venv/
+__pycache__/
+*.pyc
+.env
+
+# Vue / Node
+dashboard-vue/node_modules/
+dashboard-vue/dist/
+
+# VS Code
+.vscode/
