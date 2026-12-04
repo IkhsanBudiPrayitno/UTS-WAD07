@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "nama": "Laptop Lenovo ThinkPad E14",
+    "kategori": "Elektronik",
+    "jumlah_stok": 8,
+    "lokasi_gudang": "Rak A1"
+  },
+  {
+    "id": 2,
+    "nama": "Monitor LG 24 Inch",
+    "kategori": "Elektronik",
+    "jumlah_stok": 4,
+    "lokasi_gudang": "Rak A2"
+  },
+  {
+    "id": 3,
+    "nama": "Keyboard Logitech K120",
+    "kategori": "Periferal",
+    "jumlah_stok": 15,
+    "lokasi_gudang": "Rak B1"
+  },
+  {
+    "id": 4,
+    "nama": "Mouse Logitech B100",
+    "kategori": "Periferal",
+    "jumlah_stok": 22,
+    "lokasi_gudang": "Rak B1"
+  },
+  {
+    "id": 5,
+    "nama": "Printer Epson L3210",
+    "kategori": "Elektronik",
+    "jumlah_stok": 2,
+    "lokasi_gudang": "Rak A3"
+  },
+  {
+    "id": 6,
+    "nama": "Kabel HDMI 2 Meter",
+    "kategori": "Aksesori",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Rak C1"
+  },
+  {
+    "id": 7,
+    "nama": "Router TP-Link Archer C6",
+    "kategori": "Jaringan",
+    "jumlah_stok": 6,
+    "lokasi_gudang": "Rak D1"
+  },
+  {
+    "id": 8,
+    "nama": "Switch Tenda 8 Port",
+    "kategori": "Jaringan",
+    "jumlah_stok": 3,
+    "lokasi_gudang": "Rak D1"
+  },
+  {
+    "id": 9,
+    "nama": "UPS APC 1100VA",
+    "kategori": "Elektronik",
+    "jumlah_stok": 1,
+    "lokasi_gudang": "Rak A4"
+  },
+  {
+    "id": 10,
+    "nama": "Proyektor Epson EB-X06",
+    "kategori": "Elektronik",
+    "jumlah_stok": 5,
+    "lokasi_gudang": "Rak A4"
+  },
+  {
+    "id": 11,
+    "nama": "Kursi Kerja Ergonomis",
+    "kategori": "Furniture",
+    "jumlah_stok": 12,
+    "lokasi_gudang": "Area F1"
+  },
+  {
+    "id": 12,
+    "nama": "Meja Komputer Minimalis",
+    "kategori": "Furniture",
+    "jumlah_stok": 7,
+    "lokasi_gudang": "Area F2"
+  },
+  {
+    "id": 13,
+    "nama": "Lemari Arsip Besi",
+    "kategori": "Furniture",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Area F3"
+  },
+  {
+    "id": 14,
+    "nama": "Whiteboard 90x120",
+    "kategori": "Perlengkapan Kantor",
+    "jumlah_stok": 4,
+    "lokasi_gudang": "Rak E1"
+  },
+  {
+    "id": 15,
+    "nama": "Scanner Canon LiDE 300",
+    "kategori": "Elektronik",
+    "jumlah_stok": 9,
+    "lokasi_gudang": "Rak A5"
+  },
+  {
+    "id": 16,
+    "nama": "Headset Jabra Evolve 20",
+    "kategori": "Periferal",
+    "jumlah_stok": 6,
+    "lokasi_gudang": "Rak B2"
+  },
+  {
+    "id": 17,
+    "nama": "Flashdisk Kingston 32GB",
+    "kategori": "Penyimpanan",
+    "jumlah_stok": 18,
+    "lokasi_gudang": "Rak C2"
+  },
+  {
+    "id": 18,
+    "nama": "External HDD Seagate 1TB",
+    "kategori": "Penyimpanan",
+    "jumlah_stok": 2,
+    "lokasi_gudang": "Rak C2"
+  },
+  {
+    "id": 19,
+    "nama": "Webcam Logitech C270",
+    "kategori": "Periferal",
+    "jumlah_stok": 5,
+    "lokasi_gudang": "Rak B3"
+  },
+  {
+    "id": 20,
+    "nama": "Access Point TP-Link EAP225",
+    "kategori": "Jaringan",
+    "jumlah_stok": 10,
+    "lokasi_gudang": "Rak D2"
+  }
+]
